@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ecommerce-config
+  namespace: ecommerce
+data:
+  SPRING_RABBITMQ_HOST: rabbitmq
+  PRODUCT_SERVICE_URL: http://product-service:8080
+  PRODUCT_DB_URL: jdbc:postgresql://postgres:5432/product_db
+  ORDER_DB_URL: jdbc:postgresql://postgres:5432/order_db
+  INVENTORY_DB_URL: jdbc:postgresql://postgres:5432/inventory_db
